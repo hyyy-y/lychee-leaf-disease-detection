@@ -1,0 +1,7 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 7
+names: ['lychee Curl_Leaf', 'lychee Deficiency_Leaf', 'lychee Felt_Leaf', 'lychee Fungal_Leaf_Spot', 'lychee Healthy_Leaf', 'lychee Leaf_Blight', 'lychee Leaf_Gall']
+
